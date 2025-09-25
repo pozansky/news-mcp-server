@@ -1,0 +1,23 @@
+{
+    "model": {
+        "type": "python",
+        "module": "app",
+        "entrypoint": "main"
+    },
+    "environment": {
+        "python_version": "3.9",
+        "requirements": [
+            "fastapi==0.104.1",
+            "uvicorn==0.24.0",
+            "httpx==0.25.2",
+            "feedparser==6.0.10",
+            "beautifulsoup4==4.12.2",
+            "mcp==1.0.0",
+            "pydantic==2.5.0"
+        ]
+    },
+    "deploy": {
+        "instance_type": "ml.gpu.tiny",
+        "instance_count": 1
+    }
+}

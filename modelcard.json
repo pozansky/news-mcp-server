@@ -1,0 +1,17 @@
+{
+    "name": "news-mcp-server",
+    "description": "基于MCP协议的热点新闻获取服务器",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "license": "MIT",
+    "framework": "FastAPI",
+    "language": "python",
+    "tags": ["news", "mcp", "api", "fastapi"],
+    "repository": "https://github.com/yourusername/news-mcp-server",
+    "endpoints": {
+        "health": "/health",
+        "categories": "/news/categories",
+        "hot_news": "/news/hot",
+        "search": "/news/search"
+    }
+}
